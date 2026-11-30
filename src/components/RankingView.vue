@@ -16,7 +16,7 @@ const option = computed(() => {
     backgroundColor: 'transparent',
     animationDuration: 400,
     animation: false,
-    grid: { left: 170, right: 56, top: 30, bottom: 46 },
+    grid: { left: 126, right: 44, top: 30, bottom: 46 },
     tooltip: {
       trigger: 'item',
       backgroundColor: 'rgba(18,20,28,0.94)',
@@ -66,7 +66,7 @@ const option = computed(() => {
           return r && isRef(r) ? '#3ba1ff' : '#aab2c3'
         },
         fontSize: 10,
-        width: 150,
+        width: 112,
         overflow: 'truncate',
       },
       axisLine: { lineStyle: { color: '#2b3243' } },
